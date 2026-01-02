@@ -1,0 +1,4 @@
+data/net.bloupla.codebuffide.desktop.in
+data/net.bloupla.codebuffide.metainfo.xml.in
+data/net.bloupla.codebuffide.gschema.xml
+src/window.ui

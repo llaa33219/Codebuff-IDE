@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/net/bloupla/codebuffide">
+    <file>window.ui</file>
+    <file>style.css</file>
+    <file>icon.svg</file>
+    <file>full-logo.svg</file>
+  </gresource>
+</gresources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>net.bloupla.codebuffide</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Codebuff IDE</name>
+  <summary>AI-powered IDE with Codebuff integration</summary>
+  <description>
+    <p>
+      Codebuff IDE is a modern integrated development environment built with GTK4
+      and libadwaita. It features seamless integration with Codebuff AI assistant
+      for intelligent code assistance.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>VSCode-style interface with sidebar, editor, and panels</li>
+      <li>Integrated terminal with host system access</li>
+      <li>Codebuff AI chat panel for intelligent assistance</li>
+      <li>Syntax highlighting for multiple languages</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">net.bloupla.codebuffide.desktop</launchable>
+  <url type="homepage">https://codebuff.com</url>
+  <developer_name>Codebuff</developer_name>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.0" date="2024-01-01">
+      <description>
+        <p>Initial release</p>
+      </description>
+    </release>
+  </releases>
+</component>

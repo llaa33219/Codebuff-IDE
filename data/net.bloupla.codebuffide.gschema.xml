@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="codebuff-ide">
+  <schema id="net.bloupla.codebuffide" path="/net/bloupla/codebuffide/">
+    <key name="window-width" type="i">
+      <default>1200</default>
+      <summary>Window width</summary>
+    </key>
+    <key name="window-height" type="i">
+      <default>800</default>
+      <summary>Window height</summary>
+    </key>
+    <key name="window-maximized" type="b">
+      <default>false</default>
+      <summary>Window maximized</summary>
+    </key>
+    <key name="sidebar-visible" type="b">
+      <default>true</default>
+      <summary>Sidebar visibility</summary>
+    </key>
+    <key name="chat-panel-visible" type="b">
+      <default>true</default>
+      <summary>Chat panel visibility</summary>
+    </key>
+    <key name="terminal-visible" type="b">
+      <default>true</default>
+      <summary>Terminal panel visibility</summary>
+    </key>
+    <key name="last-directory" type="s">
+      <default>''</default>
+      <summary>Last opened directory</summary>
+    </key>
+    <key name="color-scheme" type="s">
+      <default>'default'</default>
+      <summary>Color scheme</summary>
+      <description>The color scheme: 'default' for system, 'light' for light mode, 'dark' for dark mode</description>
+    </key>
+  </schema>
+</schemalist>

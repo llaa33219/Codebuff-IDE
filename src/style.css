@@ -1,0 +1,129 @@
+/* Codebuff IDE Styles */
+
+/* Custom accent color */
+@define-color accent_color #7CFF3F;
+@define-color accent_bg_color #7CFF3F;
+@define-color accent_fg_color #000000;
+
+.sidebar {
+  background-color: @sidebar_bg_color;
+  border-right: 1px solid @borders;
+}
+
+.sidebar-button {
+  padding: 12px;
+  border-radius: 8px;
+  margin: 4px;
+}
+
+.sidebar-button:checked {
+  background-color: alpha(#7CFF3F, 0.2);
+}
+
+.editor-view {
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.terminal-panel {
+  background-color: @view_bg_color;
+  padding: 0;
+}
+
+.chat-panel {
+  background-color: @card_bg_color;
+  border-left: 1px solid @borders;
+}
+
+.chat-header {
+  padding: 12px;
+  border-bottom: 1px solid @borders;
+}
+
+.chat-messages {
+  padding: 12px;
+}
+
+.chat-input {
+  padding: 12px;
+  border-top: 1px solid @borders;
+}
+
+.chat-message {
+  padding: 8px 12px;
+  margin: 4px 0;
+  border-radius: 8px;
+}
+
+.chat-message.user {
+  background-color: @accent_bg_color;
+  margin-left: 24px;
+}
+
+.chat-message.assistant {
+  background-color: @card_bg_color;
+  margin-right: 24px;
+}
+
+.file-browser-row {
+  padding: 6px 12px;
+}
+
+.file-browser-row:hover {
+  background-color: alpha(#7CFF3F, 0.1);
+}
+
+.panel-header {
+  padding: 8px 12px;
+  font-weight: bold;
+  border-bottom: 1px solid @borders;
+  background-color: @headerbar_bg_color;
+}
+
+.terminal-tab {
+  padding: 4px 12px;
+}
+
+.welcome-label {
+  font-size: 18px;
+  color: @dim_label_color;
+}
+
+.install-warning {
+  background-color: @warning_bg_color;
+  color: @warning_fg_color;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px;
+}
+
+.new-chat-button {
+  margin: 8px;
+}
+
+/* Override suggested-action button with custom accent */
+button.suggested-action {
+  background-color: #7CFF3F;
+  color: #000000;
+}
+
+button.suggested-action:hover {
+  background-color: #8FFF5C;
+}
+
+button.suggested-action:active {
+  background-color: #6AE030;
+}
+
+.status-bar {
+  padding: 4px 12px;
+  font-size: 12px;
+  background-color: @headerbar_bg_color;
+  border-top: 1px solid @borders;
+}
+
+.source-map {
+  background-color: @view_bg_color;
+  border-left: 1px solid @borders;
+  font-size: 1px;
+}

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Codebuff IDE
+Comment=AI-powered IDE with Codebuff integration
+Exec=codebuff-ide %F
+Icon=net.bloupla.codebuffide
+Terminal=false
+Type=Application
+Categories=Development;IDE;TextEditor;
+Keywords=IDE;Editor;Code;Programming;AI;Codebuff;
+StartupNotify=true
+MimeType=text/plain;text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/x-java;text/x-python;text/x-javascript;application/json;
